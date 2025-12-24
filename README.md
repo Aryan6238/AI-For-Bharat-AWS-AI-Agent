@@ -1,3 +1,28 @@
+# AI for Bharat – AWS AI Agents Workshop
+
+This repository contains hands-on labs and implementations completed during
+the **“Build Intelligent AI Agents with Amazon Bedrock & Strands”** workshop
+conducted under the AI for Bharat initiative.
+
+## Key Concepts Covered
+- AI Agents using Amazon Bedrock
+- Strands Agents SDK
+- Tool-based and multi-agent systems
+- AWS services integration (S3, DynamoDB, Knowledge Bases)
+- Streaming responses and agent observability
+- Deployment approaches using AWS
+
+## Labs Included
+- Fundamentals of agent creation
+- Model providers and local/cloud models
+- Connecting agents with AWS services
+- MCP tools and custom tools
+- Advanced agent response processing
+- Multi-agent architectures and deployment examples
+- etc
+
+> Note: AWS services were accessed using temporary workshop credentials.
+
 # Getting started with Strands SDK
 
 In this folder we will provide Jupyter Notebook examples on how to get started with different Strands Agents functionalities.

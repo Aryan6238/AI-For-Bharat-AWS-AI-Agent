@@ -1,27 +1,91 @@
 # AI for Bharat – AWS AI Agents Workshop
 
-This repository contains hands-on labs and implementations completed during
-the **“Build Intelligent AI Agents with Amazon Bedrock & Strands”** workshop
-conducted under the AI for Bharat initiative.
+This repository contains hands-on labs, notebooks, and sample implementations completed during the  
+**“Build Intelligent AI Agents with Amazon Bedrock & Strands”** workshop, conducted under the **AI for Bharat** initiative.
 
-## Key Concepts Covered
-- AI Agents using Amazon Bedrock
-- Strands Agents SDK
-- Tool-based and multi-agent systems
-- AWS services integration (S3, DynamoDB, Knowledge Bases)
-- Streaming responses and agent observability
-- Deployment approaches using AWS
+The workshop focused on designing, building, and deploying intelligent AI agents using modern AWS AI services and open-source agent frameworks.
 
-## Labs Included
-- Fundamentals of agent creation
-- Model providers and local/cloud models
-- Connecting agents with AWS services
-- MCP tools and custom tools
-- Advanced agent response processing
-- Multi-agent architectures and deployment examples
-- etc
+---
 
-> Note: AWS services were accessed using temporary workshop credentials.
+## 🚀 Workshop Overview
+
+The workshop provided practical exposure to:
+- Building **model-driven AI agents**
+- Integrating agents with **AWS-managed services**
+- Designing **tool-based and multi-agent systems**
+- Understanding **deployment and observability** for production-ready AI agents
+
+All implementations were executed locally using VS Code and Python, with cloud interactions performed via AWS CLI and SDKs.
+
+---
+
+## 🧠 Key Concepts Covered
+
+- **Amazon Bedrock** – Foundation model access for AI agents  
+- **Strands Agents SDK** – Lightweight, model-driven AI agent framework  
+- **Agent orchestration & tool calling**
+- **Multi-agent architectures** (agent-as-tool, swarm, graph agents)
+- **AWS service integration**:
+  - Amazon S3 (knowledge & data storage)
+  - Amazon DynamoDB (state & records)
+  - Amazon Bedrock Knowledge Bases
+- **Streaming responses & advanced agent processing**
+- **Observability and evaluation**
+- **Deployment strategies** using AWS Lambda, Fargate, and AgentCore
+
+---
+
+## 🧪 Labs Included
+
+- **Fundamentals of AI Agent Creation**
+- **Model Providers**
+  - Amazon Bedrock models
+  - Local models (Ollama)
+  - Cloud-based models
+- **Connecting Agents with AWS Services**
+- **MCP Tools & Custom Tool Integration**
+- **Advanced Agent Response Processing**
+- **Persistent Memory & Guardrails**
+- **Multi-Agent Systems**
+- **Deployment Examples**
+  - Lambda-based deployment
+  - Containerized deployment (Fargate)
+  - AgentCore workflows
+
+---
+
+## 🛠️ Tech Stack
+
+- **Python 3.10+**
+- **Amazon Bedrock**
+- **AWS CLI & SDK (Boto3)**
+- **Strands Agents SDK**
+- **Jupyter Notebooks**
+- **VS Code**
+- **Git & GitHub**
+
+---
+
+## 🔐 AWS Access Notes
+
+> ⚠️ **Important**
+
+AWS services in this workshop were accessed using **temporary workshop-provided credentials**.
+
+- Some notebooks require valid AWS credentials to run successfully
+- Resource names (S3 buckets, DynamoDB tables, Knowledge Bases) are workshop-specific
+- To rerun these labs independently, configure your own AWS account and update the resource identifiers accordingly
+
+---
+
+## 📌 Purpose of This Repository
+
+This repository is intended to:
+- Document hands-on learning with **AWS AI & Agent systems**
+- Showcase practical experience with **Bedrock-based AI agents**
+- Serve as a reference for building **production-grade AI agent workflows**
+- Demonstrate cloud-native AI engineering practices
+
 
 # Getting started with Strands SDK
 
@@ -53,3 +117,15 @@ In this folder we will provide Jupyter Notebook examples on how to get started w
 |---------|------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
 | D1      | [AWS Lambda Deployment](03-deployment/01-lambda-deployment)       | Deploying your agent to an AWS Lambda Function                                                  |
 | D2      | [AWS Fargate Deployment](03-deployment/02-fargate-deployment)     | Deploying your agent to AWS Fargate                                                             |
+
+---
+
+## 👤 Author
+
+**Aryan Jalak**  
+B.Tech – Computer Science & Engineering (AI & Analytics)  
+MIT ADT University, Pune  
+
+---
+
+⭐ If you find this repository useful, feel free to star it!
